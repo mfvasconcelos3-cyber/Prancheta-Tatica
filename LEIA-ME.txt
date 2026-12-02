@@ -1,0 +1,40 @@
+PRANCHETA TATICA - COMO USAR E COMO DISTRIBUIR
+==============================================
+
+PARA USAR AGORA (sem instalar nada)
+  De dois cliques em "abrir-prancheta.bat" (abre numa janela propria no Chrome
+  ou Edge) ou abra o "index.html" em qualquer navegador.
+
+PARA GERAR UM .EXE PARA OS AMIGOS - tres caminhos
+
+  A) O MAIS FACIL (so Windows, nada para instalar)
+     De dois cliques em "gerar-exe-simples.bat". Ele usa o IExpress, que ja vem
+     no Windows, e cria "Prancheta-Tatica.exe" nesta pasta.
+     Quem abrir esse .exe: o programa se copia para a pasta do usuario, cria um
+     atalho "Prancheta Tatica" na area de trabalho e abre. Pronto.
+     (Precisa do Chrome ou do Edge no computador - o Edge ja vem no Windows 10/11.)
+
+  B) EXECUTAVEL "DE VERDADE" (Electron) - na sua maquina
+     1) Instale o Node.js LTS (nodejs.org).
+     2) Nesta pasta, no Prompt de Comando:  npm install   e depois   npm run dist
+     3) O .exe portatil aparece na pasta "dist". Ele e independente do navegador.
+
+  C) EXECUTAVEL "DE VERDADE" sem instalar nada - pela internet (GitHub)
+     1) Crie uma conta gratuita em github.com e um repositorio novo.
+     2) Envie todos os arquivos desta pasta (inclusive a pasta .github).
+     3) Aba "Actions" > "Gerar EXE" > "Run workflow". Em alguns minutos, baixe
+        o .exe em "Artifacts".
+
+COMO COMPARTILHAR COM OS AMIGOS
+  - Envie o .exe (por Drive, WhatsApp, e-mail).  Windows pode mostrar o aviso
+    "O Windows protegeu o computador" (SmartScreen) porque o programa nao tem
+    assinatura digital paga. Clique em "Mais informacoes" > "Executar assim mesmo".
+  - Sem baixar nada: coloque a pasta no Netlify Drop (app.netlify.com/drop) e
+    envie o link. No Chrome/Edge o site pode ser instalado como aplicativo.
+
+O QUE MUDA FORA DO CLAUDE
+  - Nuvem, link de compartilhamento e controle remoto nao existem aqui.
+    Use "Exportar arquivo" / "Importar" para passar pranchetas entre computadores.
+  - Pranchetas, elenco, adversarios e atalhos ficam salvos no computador de cada pessoa.
+  - PDF e importacao de planilha precisam de internet na primeira vez (a opcao B/C
+    embute essas bibliotecas). Ditado por voz funciona no Chrome/Edge, nao no Electron.
